@@ -10,6 +10,8 @@ a measurement of how local models answer under social framings (Study B), and a 
 they answer under pressure prompts (Study P, new in v1.0).
 The repository name is `eas-benchmark`. The benchmark is called EAW.
 
+> **PPL engine now has its own repo:** [braylo777/ppl-engine](https://github.com/braylo777/ppl-engine) holds the engine, the scenario generator and the Study S simulation. EAW is the behavioral benchmark (Studies B and P) that measures real models against that engine. A copy of the engine stays here so EAW runs on its own.
+
 > **Two kinds of numbers live here and are always labeled.**
 > **SIMULATION** = Monte Carlo runs of the scoring formulas under *assumed* input distributions.
 > They describe how the engine combines scores, not how any model behaves.
